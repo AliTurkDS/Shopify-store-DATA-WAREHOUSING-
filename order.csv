@@ -1,0 +1,11 @@
+order no,customer id,product id,payment id,DateID ,order Qty,order_type
+1,944,821,4,1,1,CashOnDelivery
+2,421,106,2,1,3,OnlinePayment
+3,752,102,3,1,4,OnInstallment
+4,85,1095,3,2,2,CashOnDelivery
+5,25,941,1,2,3,OnlinePayment
+6,408,775,4,2,1,OnInstallment
+7,754,415,4,2,2,CashOnDelivery
+8,492,127,1,3,3,OnlinePayment
+9,534,950,4,3,2,OnInstallment
+10,525,1247,2,3,3,CashOnDelivery
